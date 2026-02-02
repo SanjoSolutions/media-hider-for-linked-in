@@ -1,0 +1,53 @@
+/* LinkedIn Image Hider - Injected Styles */
+
+/*
+ * Target the main content wrapper that contains post images.
+ * This hides the entire image section including its container,
+ * preventing empty space.
+ */
+
+/* Main image containers in feed posts */
+.linkedin-images-hidden .update-components-image,
+.linkedin-images-hidden .feed-shared-image,
+.linkedin-images-hidden .feed-shared-article__preview,
+.linkedin-images-hidden .feed-shared-external-video__thumbnail,
+.linkedin-images-hidden .feed-shared-mini-update-v2__reshared-content .update-components-image,
+.linkedin-images-hidden .feed-shared-update-v2__update-content-wrapper .update-components-image {
+  display: none !important;
+}
+
+/* Carousel/multiple image posts */
+.linkedin-images-hidden .feed-shared-carousel,
+.linkedin-images-hidden .update-components-carousel {
+  display: none !important;
+}
+
+/* Document/PDF previews with images */
+.linkedin-images-hidden .feed-shared-document,
+.linkedin-images-hidden .update-components-document {
+  display: none !important;
+}
+
+/* Video thumbnails */
+.linkedin-images-hidden .video-js,
+.linkedin-images-hidden .feed-shared-linkedin-video,
+.linkedin-images-hidden .update-components-linkedin-video {
+  display: none !important;
+}
+
+/* Article link previews (the big image cards) */
+.linkedin-images-hidden .feed-shared-article,
+.linkedin-images-hidden .update-components-article {
+  display: none !important;
+}
+
+/* Poll images */
+.linkedin-images-hidden .feed-shared-poll__image {
+  display: none !important;
+}
+
+/* Celebration/event images */
+.linkedin-images-hidden .feed-shared-celebration-image,
+.linkedin-images-hidden .update-components-celebration {
+  display: none !important;
+}
