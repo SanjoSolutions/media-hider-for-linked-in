@@ -16,9 +16,13 @@
   display: none !important;
 }
 
-/* Carousel/multiple image posts */
+/* Carousel/multiple image posts and slideshows */
 .linkedin-images-hidden .feed-shared-carousel,
-.linkedin-images-hidden .update-components-carousel {
+.linkedin-images-hidden .update-components-carousel,
+.linkedin-images-hidden .carousel-container,
+.linkedin-images-hidden .feed-shared-update-v2__content,
+.linkedin-images-hidden [data-urn*="carousel"],
+.linkedin-images-hidden [data-urn*="slideshow"] {
   display: none !important;
 }
 
