@@ -41,6 +41,16 @@
   display: none !important;
 }
 
+/* Link preview cards */
+.linkedin-images-hidden .feed-shared-external-link,
+.linkedin-images-hidden .update-components-external-link,
+.linkedin-images-hidden .feed-shared-article__link-container,
+.linkedin-images-hidden .article-card,
+.linkedin-images-hidden .feed-shared-news-module,
+.linkedin-images-hidden .update-components-mini-update-v2 .artdeco-card {
+  display: none !important;
+}
+
 /* Poll images */
 .linkedin-images-hidden .feed-shared-poll__image {
   display: none !important;
