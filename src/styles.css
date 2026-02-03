@@ -1,5 +1,6 @@
 /* LinkedIn Image Hider - Injected Styles */
 
-.linkedin-images-hidden .feed-shared-update-v2__content {
+.linkedin-images-hidden .feed-shared-update-v2__content,
+.linkedin-images-hidden .update-components-article-first-party__content-container {
   display: none !important;
 }
